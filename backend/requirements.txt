@@ -134,5 +134,5 @@ prophet==1.1.5
 statsmodels==0.14.0
 
 # Deployment
-gunicorn==21.2.0
+gunicorn==22.0.0
 docker==6.1.3
