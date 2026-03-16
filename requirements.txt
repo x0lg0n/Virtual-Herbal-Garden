@@ -15,7 +15,7 @@ python-multipart==0.0.6
 werkzeug==2.3.6
 open3d==0.17.0
 transformers==4.32.1
-torch==2.0.1
+torch==2.8.0
 torchvision==0.15.2
 boto3==1.28.25
 psycopg2-binary==2.9.7
