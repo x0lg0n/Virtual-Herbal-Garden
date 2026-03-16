@@ -1,0 +1,138 @@
+# FastAPI Backend Requirements - Advanced Virtual Herbal Garden
+# Research-grade AI/ML dependencies for botanical analysis
+
+# Core FastAPI and async support
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Database and ORM
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.0
+asyncpg==0.29.0
+motor==3.3.2  # Async MongoDB driver
+pymongo==4.6.0
+
+# AI/ML Core Framework
+torch==2.1.1
+torchvision==0.16.1
+torchaudio==2.1.1
+transformers==4.36.2
+datasets==2.15.0
+accelerate==0.25.0
+
+# Computer Vision - Advanced Models
+ultralytics==8.0.220  # YOLOv8
+timm==0.9.12  # Vision Transformers
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+albumentations==1.3.1
+Pillow==10.1.0
+imageio==2.33.1
+scikit-image==0.22.0
+
+# NLP and LangChain
+langchain==0.0.350
+langchain-community==0.0.1
+langchain-core==0.1.0
+langchain-experimental==0.0.47
+openai==1.3.9
+anthropic==0.7.8
+sentence-transformers==2.2.2
+spacy==3.7.2
+nltk==3.8.1
+
+# Hugging Face Integration
+huggingface-hub==0.19.4
+tokenizers==0.15.0
+safetensors==0.4.1
+
+# Vector Databases and Embeddings
+pinecone-client==2.2.4
+weaviate-client==3.25.3
+chromadb==0.4.18
+faiss-cpu==1.7.4
+
+# Scientific Computing
+numpy==1.25.2
+scipy==1.11.4
+pandas==2.1.4
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+bokeh==3.3.2
+
+# Image Processing and 3D
+open3d==0.18.0
+trimesh==4.0.5
+pywavefront==1.3.3
+imageio-ffmpeg==0.4.9
+
+# Data Validation and Serialization
+pydantic==2.5.1
+pydantic-settings==2.1.0
+marshmallow==3.20.1
+
+# API Documentation and Testing
+httpx==0.25.2
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Caching and Background Tasks
+redis==5.0.1
+celery==5.3.4
+flower==2.0.1
+
+# File Processing
+python-magic==0.4.27
+xlsxwriter==3.1.9
+reportlab==4.0.7
+
+# Authentication and Security
+python-jose[cryptography]==3.3.0
+bcrypt==4.1.2
+cryptography==41.0.8
+
+# Monitoring and Logging
+prometheus-client==0.19.0
+structlog==23.2.0
+python-json-logger==2.0.7
+
+# Environment and Configuration
+python-dotenv==1.0.0
+pyyaml==6.0.1
+click==8.1.7
+
+# Development Tools
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Research-specific packages
+biopython==1.82  # For biological data processing
+rdkit==2023.9.1  # For chemical compound analysis
+networkx==3.2.1  # For molecular network analysis
+pubchempy==1.0.4  # For chemical database queries
+
+# Advanced ML
+optuna==3.4.0  # Hyperparameter optimization
+ray[tune]==2.8.1  # Distributed training
+wandb==0.16.1  # Experiment tracking
+
+# Additional Computer Vision
+segment-anything==1.0
+detectron2 @ git+https://github.com/facebookresearch/detectron2.git
+clip-by-openai==1.0
+
+# Time series for plant growth analysis
+prophet==1.1.5
+statsmodels==0.14.0
+
+# Deployment
+gunicorn==21.2.0
+docker==6.1.3

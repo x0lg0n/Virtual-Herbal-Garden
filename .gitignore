@@ -1,0 +1,27 @@
+/.qodo
+/.zencoder
+/.zenflow
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local cache / temp
+.cache/
+tmp/
+temp/
