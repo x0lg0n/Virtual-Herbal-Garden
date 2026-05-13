@@ -35,7 +35,7 @@ imageio==2.33.1
 scikit-image==0.22.0
 
 # NLP and LangChain
-langchain==0.0.350
+langchain==0.3.30
 langchain-community==0.0.1
 langchain-core==0.1.0
 langchain-experimental==0.0.47
