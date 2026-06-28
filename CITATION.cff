@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this project in your research, please cite it as follows."
+title: "AI Based Medical Plant Detection and 3D Reconstruction (3D HerbVision)"
+abstract: >-
+  An end-to-end pipeline for medicinal plant detection with YOLOv8 and 3D
+  reconstruction via Neural Radiance Fields (NeRF), visualized in an interactive
+  Three.js viewer and served through a FastAPI backend.
+authors:
+  - family-names: Kushawaha
+    given-names: Nikhil
+    orcid: ""
+  - family-names: Kunwar
+    given-names: Siddhartha
+    orcid: ""
+  - family-names: Trivedi
+    given-names: Vansh
+    orcid: ""
+  - family-names: Pandey
+    given-names: Ansh Kumar
+    orcid: ""
+date-released: 2026-05-01
+contact:
+  - family-names: Kunwar
+    given-names: Siddhartha
+keywords:
+  - medicinal-plants
+  - yolo
+  - neural-radiance-fields
+  - 3d-reconstruction
+  - computer-vision
+license: MIT
+url: "https://github.com/x0lg0n/Virtual-Herbal-Garden"
+repository-code: "https://github.com/x0lg0n/Virtual-Herbal-Garden.git"
