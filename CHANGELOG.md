@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - MIT License, contributing guide, code of conduct, and security policy.
 - Project report & poster added under `docs/`.
 - Full README rewrite with detection/reconstruction metrics and dataset stats.
+- `docs/ARCHITECTURE.md`, `docs/INSTALL.md`, `docs/DATASET.md`, `docs/MODEL_CARD.md`.
+- Dockerfile and docker-compose.yml for the FastAPI backend.
 
 ## [1.0.0] — 2026-06-25
 

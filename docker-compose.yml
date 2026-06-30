@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: .
+    image: virtual-herbal-garden:latest
+    container_name: virtual-herbal-garden-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount trained weights + scenes (gitignored / downloaded separately)
+      - ./models:/app/models
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

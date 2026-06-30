@@ -285,6 +285,10 @@ Covers backend route smoke tests and detection utility helpers.
 |----------|----------|
 | [📄 Project Report (`docs/3D-HerbVision-Project-Report.pdf`)](docs/3D-HerbVision-Project-Report.pdf) | Full B.Tech report: background, methodology, implementations, results, discussion |
 | [🎓 Project Poster (`docs/3D-HerbVision-Poster.pdf`)](docs/3D-HerbVision-Poster.pdf) | Summary poster for the project |
+| [🏗️ Architecture (`docs/ARCHITECTURE.md`)](docs/ARCHITECTURE.md) | How the system's modules connect and the data flow |
+| [⚙️ Installation (`docs/INSTALL.md`)](docs/INSTALL.md) | Step-by-step Windows/CPU setup guide |
+| [📊 Dataset (`docs/DATASET.md`)](docs/DATASET.md) | MedLeaf dataset layout, splits, annotation format |
+| [🧠 Model Card (`docs/MODEL_CARD.md`)](docs/MODEL_CARD.md) | YOLOv8n model details, metrics, limitations |
 | **Google Drive — Training Folder** | YOLOv8 training notebook, results, `best.pt` |
 
 **Suggested citation (report):**
